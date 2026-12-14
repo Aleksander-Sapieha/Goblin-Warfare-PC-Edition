@@ -173,6 +173,11 @@ PluginLoader::getEnemies() const {
     return enemies;
 }
 
+const std::vector<RegisteredItem>&
+PluginLoader::getItems() const {
+    return items;
+}
+
 void PluginLoader::unloadAll() {
     // Remove all registered callbacks before unloading libraries.
     enemies.clear();
