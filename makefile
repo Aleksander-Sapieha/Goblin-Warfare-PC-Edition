@@ -21,9 +21,6 @@ WIN_CXX = x86_64-w64-mingw32-g++
 CPPFLAGS = -IModSDK
 
 SDK = src/ModSDK
-PLUGIN_SRC = mods/Dragon\ Mod/Dragon.cpp
-
-APPLE_SRC=  mods/Apple\ Mod/Apple.cpp
 
 all: linux
 	@echo "Make All Finished"
@@ -37,17 +34,8 @@ linux:
 	@rm -f sdd.o sdd_lexer.o sdd_parser.o
 	@echo "Make Linux Finished"
 
-# Dont use windows
-windows:
-	@echo "Making Windows"
-	@mkdir -p build/windows
-	$(WIN_CC) -c $(SRC_C)
-	$(WIN_CXX) $(CPPFLAGS) $(SRC) sdd.o sdd_lexer.o sdd_parser.o -static -o $(WINPATH)
-	@rm -f sdd.o sdd_lexer.o sdd_parser.o
-	@echo "Make Windows Finished"
-
 clean:
-	@rm -f $(WINPATH) $(LINPATH)
+	@rm -f $(LINPATH)
 	@rm -f sdd.o sdd_lexer.o sdd_parser.o
 	@rm -f "mods/Dragon Mod/enemies.so" "mods/Dragon Mod/enemies.dll"
 	@echo "make clean finished"
