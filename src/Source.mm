@@ -8,16 +8,16 @@
 **  Aleksander Sapieha (sourceguy68@gmail.com)
 */
 
-#include <iostream>
-#include <thread>
-#include <chrono>
-#include <random>
-#include <list>
-#include <algorithm>
-#include <string>
-#include <vector>
-#include <cstdint>
-#include <limits>
+#import <iostream>
+#import <thread>
+#import <chrono>
+#import <random>
+#import <list>
+#import <algorithm>
+#import <string>
+#import <vector>
+#import <cstdint>
+#import <limits>
 #include <memory>
 
 #include "Player.hpp"
