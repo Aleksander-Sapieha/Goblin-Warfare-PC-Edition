@@ -774,6 +774,8 @@ int parser_parse_file(
     const char* filepath,
     SDDDocument* document
 ) {
+    memset(self, 0, sizeof(Parser));
+
     FILE* file = fopen(filepath, "rb");
 
     if (file == NULL) {

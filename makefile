@@ -26,7 +26,7 @@ all: linux
 linux: $(LINPATH)
 
 $(LINPATH): $(LIN_OBJ) $(LIN_C_OBJ) $(LIN_MM_OBJ)
-	$(CXX) $^ -ldl -lobjc -o $@
+	$(CXX) $^ -ldl -o $@
 
 build/linux/%.o: src/%.cpp
 	@mkdir -p $(dir $@)
@@ -38,7 +38,7 @@ build/linux/SDD/%.o: src/SDD/%.c
 
 $(LIN_MM_OBJ): $(SRC_MM)
 	@mkdir -p $(dir $@)
-	$(CXX) $(CPPFLAGS) -x objective-c++ -c $< -o $@
+	$(CXX) $(CPPFLAGS) -x c++ -c $< -o $@
 
 windows:
 	@echo "Windows target not yet configured"
